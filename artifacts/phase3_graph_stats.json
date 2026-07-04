@@ -1,0 +1,15 @@
+{
+  "gnn_metrics": {
+    "accuracy": 0.7272727272727273,
+    "precision": 0.5333333333333333,
+    "recall": 0.8
+  },
+  "graph_nodes": 220,
+  "graph_edges": 228,
+  "neo4j_status": "success",
+  "neo4j_stats": {
+    "node_count": 220,
+    "edge_count": 225,
+    "fraud_rings": 6
+  }
+}

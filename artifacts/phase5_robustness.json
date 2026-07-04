@@ -1,0 +1,115 @@
+{
+  "adversarial": {
+    "samples_tested": 20,
+    "samples_evaded": 2,
+    "evasion_rate": 0.1,
+    "attack": "ZooAttack (ART 1.20)",
+    "mean_l2_perturbation": 0.0,
+    "original_probs": [
+      0.993,
+      0.982,
+      0.991,
+      0.981,
+      0.999,
+      0.983,
+      0.986,
+      0.997,
+      0.988,
+      0.992,
+      0.989,
+      0.985,
+      0.984,
+      0.99,
+      1.0,
+      0.996,
+      0.98,
+      0.982,
+      0.999,
+      0.985
+    ],
+    "adversarial_probs": [
+      0.993,
+      0.944,
+      0.991,
+      0.981,
+      0.999,
+      0.983,
+      0.986,
+      0.997,
+      0.988,
+      0.992,
+      0.989,
+      0.985,
+      0.984,
+      0.903,
+      1.0,
+      0.996,
+      0.98,
+      0.982,
+      0.999,
+      0.985
+    ]
+  },
+  "fraud_scenarios": {
+    "layering": {
+      "pattern": "Layering - obfuscate origin",
+      "steps": 3,
+      "detected_steps": 1,
+      "detection_rate": 0.33,
+      "scores": [
+        0.952,
+        0.989,
+        0.976
+      ],
+      "verdict": "FLAGGED"
+    },
+    "smurfing": {
+      "pattern": "Smurfing - split amounts below detection threshold",
+      "steps": 5,
+      "detected_steps": 1,
+      "detection_rate": 0.2,
+      "scores": [
+        0.942,
+        0.973,
+        0.958,
+        0.969,
+        0.98
+      ],
+      "verdict": "FLAGGED"
+    },
+    "circular_transfer": {
+      "pattern": "Circular - money laundering ring",
+      "steps": 3,
+      "detected_steps": 2,
+      "detection_rate": 0.67,
+      "scores": [
+        0.985,
+        0.901,
+        0.999
+      ],
+      "verdict": "FLAGGED"
+    },
+    "mule_chain": {
+      "pattern": "Mule chain - account takeover ring",
+      "steps": 3,
+      "detected_steps": 3,
+      "detection_rate": 1.0,
+      "scores": [
+        1.0,
+        1.0,
+        0.999
+      ],
+      "verdict": "FLAGGED"
+    },
+    "account_takeover": {
+      "pattern": "Account takeover - sudden high-value transfer",
+      "steps": 1,
+      "detected_steps": 1,
+      "detection_rate": 1.0,
+      "scores": [
+        1.0
+      ],
+      "verdict": "FLAGGED"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+.git
+.gitignore
+artifacts/*.pkl
+artifacts/sutra_model.pkl
+artifacts/sutra_pipeline.pkl
+artifacts/sutra_pipeline_xgb_only.pkl

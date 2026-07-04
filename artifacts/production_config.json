@@ -1,0 +1,33 @@
+{
+  "title": "Sutra Fraud Intelligence - Production",
+  "phases": {
+    "phase_1": {
+      "name": "XGBoost Baseline Scorer",
+      "enabled": true,
+      "metrics_file": "artifacts/phase1_results.json"
+    },
+    "phase_3": {
+      "name": "Graph Intelligence",
+      "enabled": true,
+      "neo4j_uri": "bolt://neo4j:7687",
+      "visualization": "cytoscape"
+    },
+    "phase_4": {
+      "name": "Streaming Layer",
+      "enabled": true,
+      "valkey_host": "valkey",
+      "valkey_port": 6379
+    },
+    "phase_5": {
+      "name": "Robustness Testing",
+      "enabled": true,
+      "metrics_file": "artifacts/phase5_robustness.json"
+    },
+    "phase_6": {
+      "name": "Drift Monitoring (Evidently AI)",
+      "enabled": true,
+      "metrics_file": "artifacts/phase6_drift_report.json"
+    }
+  },
+  "update_interval_seconds": 30
+}

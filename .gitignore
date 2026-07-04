@@ -1,0 +1,15 @@
+# Large binary artifacts — not tracked in git
+artifacts/sutra_pipeline.pkl
+artifacts/sutra_pipeline_xgb_only.pkl
+artifacts/sutra_model.pkl
+data/DataSet.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Docker volumes
+neo4j_data/
+valkey_data/

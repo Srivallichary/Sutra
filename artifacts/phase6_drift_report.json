@@ -1,0 +1,142 @@
+{
+  "engine": "Evidently AI 0.7",
+  "reference_size": 300,
+  "current_size": 300,
+  "total_features_checked": 16,
+  "drifted_features": [
+    "F115",
+    "F531",
+    "F2582",
+    "F2678",
+    "F2956",
+    "F3043",
+    "F3887",
+    "F3894"
+  ],
+  "drifted_count": 8,
+  "drift_percentage": 50.0,
+  "detailed_scores": {
+    "F115": {
+      "p_value": 0.003111,
+      "is_drifted": true
+    },
+    "F321": {
+      "p_value": 0.081218,
+      "is_drifted": false
+    },
+    "F527": {
+      "p_value": 0.292647,
+      "is_drifted": false
+    },
+    "F531": {
+      "p_value": 0.026515,
+      "is_drifted": true
+    },
+    "F670": {
+      "p_value": 0.782312,
+      "is_drifted": false
+    },
+    "F1692": {
+      "p_value": 0.999998,
+      "is_drifted": false
+    },
+    "F2082": {
+      "p_value": 0.584981,
+      "is_drifted": false
+    },
+    "F2122": {
+      "p_value": 0.518269,
+      "is_drifted": false
+    },
+    "F2582": {
+      "p_value": 0.0,
+      "is_drifted": true
+    },
+    "F2678": {
+      "p_value": 0.0,
+      "is_drifted": true
+    },
+    "F2737": {
+      "p_value": 0.210057,
+      "is_drifted": false
+    },
+    "F2956": {
+      "p_value": 3e-06,
+      "is_drifted": true
+    },
+    "F3043": {
+      "p_value": 0.0,
+      "is_drifted": true
+    },
+    "F3836": {
+      "p_value": 0.121227,
+      "is_drifted": false
+    },
+    "F3887": {
+      "p_value": 0.0,
+      "is_drifted": true
+    },
+    "F3894": {
+      "p_value": 3e-06,
+      "is_drifted": true
+    }
+  },
+  "evidently_summary": [
+    {
+      "id": "15e89f895b482f9b84ba7274ed18a106",
+      "metric_name": "DriftedColumnsCount(drift_share=0.5)",
+      "config": {
+        "type": "evidently:metric_v2:DriftedColumnsCount",
+        "drift_share": 0.5
+      },
+      "value": {
+        "count": 8.0,
+        "share": 0.5
+      }
+    },
+    {
+      "id": "fde4d86875df4e39287505d6c301d789",
+      "metric_name": "ValueDrift(column=F115,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "F115",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.0031114599011612286
+    },
+    {
+      "id": "18e6a2fdd2693471582f22cdcd2cf6b5",
+      "metric_name": "ValueDrift(column=F321,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "F321",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.0812184963146534
+    },
+    {
+      "id": "c760296b035aae46613b1cfdeb091a06",
+      "metric_name": "ValueDrift(column=F527,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "F527",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.2926468667924955
+    },
+    {
+      "id": "bf1d35273534155fbe95ce25f1d3d008",
+      "metric_name": "ValueDrift(column=F531,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "F531",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.026515154829730034
+    }
+  ]
+}

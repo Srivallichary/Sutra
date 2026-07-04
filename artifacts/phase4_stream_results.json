@@ -1,0 +1,451 @@
+[
+  {
+    "idx": 9033,
+    "account_id": 33,
+    "risk_score": 0.0081,
+    "baseline_mean": 0.204,
+    "baseline_std": 0.0151,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9034,
+    "account_id": 34,
+    "risk_score": 0.0566,
+    "baseline_mean": 0.1777,
+    "baseline_std": 0.0091,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9035,
+    "account_id": 35,
+    "risk_score": 0.008,
+    "baseline_mean": 0.1957,
+    "baseline_std": 0.014,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9036,
+    "account_id": 36,
+    "risk_score": 0.0007,
+    "baseline_mean": 0.2318,
+    "baseline_std": 0.0174,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9037,
+    "account_id": 37,
+    "risk_score": 0.0086,
+    "baseline_mean": 0.3034,
+    "baseline_std": 0.0222,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9038,
+    "account_id": 38,
+    "risk_score": 0.0007,
+    "baseline_mean": 0.218,
+    "baseline_std": 0.0162,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9039,
+    "account_id": 39,
+    "risk_score": 0.0006,
+    "baseline_mean": 0.2434,
+    "baseline_std": 0.0181,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9040,
+    "account_id": 40,
+    "risk_score": 0.0111,
+    "baseline_mean": 0.1907,
+    "baseline_std": 0.0134,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9041,
+    "account_id": 41,
+    "risk_score": 0.005,
+    "baseline_mean": 0.2503,
+    "baseline_std": 0.0187,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9042,
+    "account_id": 42,
+    "risk_score": 0.0062,
+    "baseline_mean": 0.1939,
+    "baseline_std": 0.014,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9043,
+    "account_id": 43,
+    "risk_score": 0.0006,
+    "baseline_mean": 0.2366,
+    "baseline_std": 0.018,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9044,
+    "account_id": 44,
+    "risk_score": 0.9373,
+    "baseline_mean": 0.1992,
+    "baseline_std": 0.0549,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9045,
+    "account_id": 45,
+    "risk_score": 0.0055,
+    "baseline_mean": 0.272,
+    "baseline_std": 0.0199,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9046,
+    "account_id": 46,
+    "risk_score": 0.0139,
+    "baseline_mean": 0.1721,
+    "baseline_std": 0.0118,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9047,
+    "account_id": 47,
+    "risk_score": 0.0012,
+    "baseline_mean": 0.2327,
+    "baseline_std": 0.0176,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9048,
+    "account_id": 48,
+    "risk_score": 0.0008,
+    "baseline_mean": 0.2738,
+    "baseline_std": 0.0203,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9049,
+    "account_id": 49,
+    "risk_score": 0.0006,
+    "baseline_mean": 0.2137,
+    "baseline_std": 0.0159,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9050,
+    "account_id": 50,
+    "risk_score": 0.9833,
+    "baseline_mean": 0.2518,
+    "baseline_std": 0.0544,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9051,
+    "account_id": 51,
+    "risk_score": 0.0065,
+    "baseline_mean": 0.21,
+    "baseline_std": 0.0156,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9052,
+    "account_id": 52,
+    "risk_score": 0.0069,
+    "baseline_mean": 0.1416,
+    "baseline_std": 0.01,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9053,
+    "account_id": 53,
+    "risk_score": 0.0053,
+    "baseline_mean": 0.2238,
+    "baseline_std": 0.0163,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9054,
+    "account_id": 54,
+    "risk_score": 0.0035,
+    "baseline_mean": 0.1836,
+    "baseline_std": 0.0134,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9055,
+    "account_id": 55,
+    "risk_score": 0.0063,
+    "baseline_mean": 0.2724,
+    "baseline_std": 0.0202,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9056,
+    "account_id": 56,
+    "risk_score": 0.6635,
+    "baseline_mean": 0.1834,
+    "baseline_std": 0.036,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9057,
+    "account_id": 57,
+    "risk_score": 0.9572,
+    "baseline_mean": 0.2546,
+    "baseline_std": 0.0522,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9058,
+    "account_id": 58,
+    "risk_score": 0.0007,
+    "baseline_mean": 0.1979,
+    "baseline_std": 0.0153,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9059,
+    "account_id": 59,
+    "risk_score": 0.0076,
+    "baseline_mean": 0.2506,
+    "baseline_std": 0.0185,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9060,
+    "account_id": 60,
+    "risk_score": 0.0013,
+    "baseline_mean": 0.1374,
+    "baseline_std": 0.0101,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9061,
+    "account_id": 61,
+    "risk_score": 0.0085,
+    "baseline_mean": 0.2283,
+    "baseline_std": 0.0164,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9062,
+    "account_id": 62,
+    "risk_score": 0.2506,
+    "baseline_mean": 0.1952,
+    "baseline_std": 0.0043,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9063,
+    "account_id": 63,
+    "risk_score": 0.0135,
+    "baseline_mean": 0.2686,
+    "baseline_std": 0.0194,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9064,
+    "account_id": 64,
+    "risk_score": 0.0006,
+    "baseline_mean": 0.2449,
+    "baseline_std": 0.0182,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9065,
+    "account_id": 65,
+    "risk_score": 0.0978,
+    "baseline_mean": 0.2072,
+    "baseline_std": 0.0082,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9066,
+    "account_id": 66,
+    "risk_score": 0.8032,
+    "baseline_mean": 0.2607,
+    "baseline_std": 0.0403,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9067,
+    "account_id": 67,
+    "risk_score": 0.0346,
+    "baseline_mean": 0.2574,
+    "baseline_std": 0.0166,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9068,
+    "account_id": 68,
+    "risk_score": 0.0005,
+    "baseline_mean": 0.2092,
+    "baseline_std": 0.0156,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9069,
+    "account_id": 69,
+    "risk_score": 0.0004,
+    "baseline_mean": 0.243,
+    "baseline_std": 0.0181,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9070,
+    "account_id": 70,
+    "risk_score": 0.0215,
+    "baseline_mean": 0.2482,
+    "baseline_std": 0.0169,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9071,
+    "account_id": 71,
+    "risk_score": 0.0089,
+    "baseline_mean": 0.242,
+    "baseline_std": 0.0174,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9072,
+    "account_id": 72,
+    "risk_score": 0.0052,
+    "baseline_mean": 0.1936,
+    "baseline_std": 0.014,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9073,
+    "account_id": 73,
+    "risk_score": 0.0006,
+    "baseline_mean": 0.2294,
+    "baseline_std": 0.0171,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9074,
+    "account_id": 74,
+    "risk_score": 0.0005,
+    "baseline_mean": 0.2527,
+    "baseline_std": 0.0188,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9075,
+    "account_id": 75,
+    "risk_score": 0.0853,
+    "baseline_mean": 0.2033,
+    "baseline_std": 0.0088,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9076,
+    "account_id": 76,
+    "risk_score": 0.0004,
+    "baseline_mean": 0.2312,
+    "baseline_std": 0.0172,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9077,
+    "account_id": 77,
+    "risk_score": 0.8975,
+    "baseline_mean": 0.2822,
+    "baseline_std": 0.0458,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9078,
+    "account_id": 78,
+    "risk_score": 0.7685,
+    "baseline_mean": 0.269,
+    "baseline_std": 0.0373,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9079,
+    "account_id": 79,
+    "risk_score": 0.0005,
+    "baseline_mean": 0.2307,
+    "baseline_std": 0.0171,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9080,
+    "account_id": 80,
+    "risk_score": 0.0035,
+    "baseline_mean": 0.2015,
+    "baseline_std": 0.0148,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "idx": 9081,
+    "account_id": 81,
+    "risk_score": 0.9999,
+    "baseline_mean": 0.2172,
+    "baseline_std": 0.0582,
+    "baseline_count": 182,
+    "anomaly_detected": true
+  },
+  {
+    "_stats": {
+      "transactions_scored": 9082,
+      "anomalies_detected": 9050,
+      "anomaly_rate": 0.996,
+      "backend": "valkey"
+    }
+  }
+]
